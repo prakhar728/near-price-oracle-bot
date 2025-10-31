@@ -33,7 +33,7 @@ const TestnetCoins = {
     coingecko: "near",
     binance: "NEARUSDT",
     huobi: "nearusdt",
-    cryptocom: "NEAR_USDT",
+    // cryptocom: "NEAR_USDT",   //cryptocom doesn't recognise the ticker anymore
     kucoin: "NEAR-USDT",
     gate: "near_usdt",
     chainlink: "0xC12A6d1D827e23318266Ef16Ba6F397F2F91dA9b",
@@ -44,7 +44,7 @@ const TestnetCoins = {
     coingecko: "ethereum",
     binance: "ETHUSDT",
     huobi: "ethusdt",
-    cryptocom: "ETH_USDT",
+    // cryptocom: "ETH_USDT",  //cryptocom doesn't recognise the ticker anymore
     kucoin: "ETH-USDT",
     gate: "eth_usdt",
     chainlink: "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
@@ -62,7 +62,7 @@ const TestnetCoins = {
     decimals: 6,
     stablecoin: true,
     coingecko: "usd-coin",
-    cryptocom: "USDC_USDT",
+    // cryptocom: "USDC_USDT",  //cryptocom doesn't recognise the ticker anymore
     kucoin: "USDC-USDT",
     binance: "USDCUSDT",
     chainlink: "0x8fFfFfd4AfB6115b954Bd326cbe7B4BA576818f6",
@@ -73,7 +73,7 @@ const TestnetCoins = {
     stablecoin: true,
     coingecko: "dai",
     huobi: "daiusdt",
-    cryptocom: "DAI_USDT",
+    // cryptocom: "DAI_USDT", //cryptocom doesn't recognise the ticker anymore
     gate: "dai_usdt",
     binance: "DAIUSDT",
     chainlink: "0xAed0c38402a5d19df6E4c03F4E2DceD6e29c1ee9",
@@ -84,7 +84,7 @@ const TestnetCoins = {
     coingecko: "wrapped-bitcoin",
     binance: "BTCUSDT",
     huobi: "btcusdt",
-    cryptocom: "BTC_USDT",
+    // cryptocom: "BTC_USDT",  //cryptocom doesn't recognise the ticker anymore
     kucoin: "BTC-USDT",
     gate: "btc_usdt",
     chainlink: "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
@@ -94,7 +94,7 @@ const TestnetCoins = {
   "aurora.fakes.testnet": {
     decimals: 18,
     coingecko: "aurora-near",
-    cryptocom: "AURORA_USDT",
+    // cryptocom: "AURORA_USDT",  //cryptocom doesn't recognise the ticker anymore
     huobi: "aurorausdt",
     kucoin: "AURORA-USDT",
     gate: "aurora_usdt",
@@ -107,8 +107,8 @@ const TestnetCoins = {
     coingecko: "woo-network",
     binance: "WOOUSDT",
     huobi: "woousdt",
-    cryptocom: "WOO_USDT",
     kucoin: "WOO-USDT",
+    // cryptocom: "WOO_USDT",  //cryptocom doesn't recognise the ticker anymore
     gate: "woo_usdt",
     pyth: "0xb82449fd728133488d2d41131cffe763f9c1693b73c544d9ef6aaa371060dd25", // Crypto.WOO/USD
     relativeDiff: 0.01, // 1%
@@ -119,7 +119,7 @@ const TestnetCoins = {
     stablecoin: true,
     coingecko: "frax",
     chainlink: "0xB9E1E3A9feFf48998E45Fa90847ed4D467E8BcfD",
-    pyth: "0xc3d5d8d6d17081b3d0bbca6e2fa3a6704bb9a9561d9f9e1dc52db47629f862ad",
+    pyth: "0x735f591e4fed988cd38df74d8fcedecf2fe8d9111664e0fd500db9aa78b316b1",
     uniswapv3: {
       tokenIn: {
         address: "0x853d955acef822db058eb8505911ed77f175b99e", // Frax
@@ -140,7 +140,6 @@ const MainnetCoins = {
     coingecko: "near",
     binance: "NEARUSDT",
     huobi: "nearusdt",
-    cryptocom: "NEAR_USDT",
     kucoin: "NEAR-USDT",
     gate: "near_usdt",
     chainlink: "0xC12A6d1D827e23318266Ef16Ba6F397F2F91dA9b",
