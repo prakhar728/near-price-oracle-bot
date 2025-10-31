@@ -48,9 +48,9 @@ module.exports = {
     };
 
     if (
-        pjson?.version &&
-        prices_to_update.length &&
-        state.lastVersionReportTimestamp + config.VERSION_REPORT_PERIOD <= current_time
+      pjson?.version &&
+      prices_to_update.length &&
+      state.lastVersionReportTimestamp + config.VERSION_REPORT_PERIOD <= current_time
     ) {
       state.lastVersionReportTimestamp = current_time;
       txParameters.version = pjson?.version;
@@ -63,12 +63,12 @@ module.exports = {
       txParameters.claim_near = true;
     }
 
-    if (prices_to_update.length || !!txParameters.version ) {
+    if (prices_to_update.length || !!txParameters.version) {
       await near.NearCall(
         config.NEAR_ACCOUNT_ID,
         config.CONTRACT_ID,
         "report_prices",
-          txParameters
+        txParameters
       );
     }
   },

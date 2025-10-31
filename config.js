@@ -1,4 +1,4 @@
-const CONTRACT_NAME = process.env.CONTRACT_NAME || "oracle.testnet";
+const CONTRACT_NAME = process.env.CONTRACT_NAME || "priceoracle.testnet";
 
 module.exports = {
   CONTRACT_ID: CONTRACT_NAME,
